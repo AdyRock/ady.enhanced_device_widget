@@ -112,5 +112,8 @@
 	},
 	"1.1.30": {
 		"en": "Rolled back changes to the Status widget as they affected some appearances of custom HTML."
+	},
+	"1.1.31": {
+		"en": "Added an option to hide the device name and icon for a more compact widget, while keeping Edit Mode available when enabled."
 	}
 }

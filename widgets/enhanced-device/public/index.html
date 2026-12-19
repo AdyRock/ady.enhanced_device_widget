@@ -8,8 +8,8 @@
 </head>
 
 <body class="homey-widget">
-		<div class="container">
-			<div class="left-section">
+		<div id="deviceHeader" class="container">
+			<div id="deviceIdentity" class="left-section">
 				<img id="deviceIcon" src="homey-logo.png" alt="Device Icon" class="device-image-class" />
 				<div id="deviceName" class="homey-text-bold" data-i18n="widget.device"></div>
 			</div>
@@ -86,7 +86,10 @@
 			document.getElementById('enableEdit').style.display = settings.enableConfiguration ? 'flex' : 'none';
 			editEnabled = settings.enableConfiguration;
 			document.getElementById('editMode').checked = editMode;
-			document.getElementById('headerSeperator').style.display = settings.dense ? 'none' : 'flex';
+			document.getElementById('deviceIdentity').style.display = settings.hideDeviceHeader ? 'none' : 'flex';
+			document.getElementById('deviceHeader').style.display = (settings.hideDeviceHeader && !settings.enableConfiguration) ? 'none' : 'flex';
+			document.getElementById('deviceHeader').style.justifyContent = settings.hideDeviceHeader ? 'flex-end' : '';
+			document.getElementById('headerSeperator').style.display = (settings.dense || settings.hideDeviceHeader) ? 'none' : 'flex';
 
 			Homey.api('GET', `/?disabledCapabilities=${widgetId}`, {})
 				.then((result) =>
@@ -217,7 +220,7 @@
 							{
 								if ((capability.type === "boolean") && capability.getable)
 								{
-									if (editEnabled || (capability.id !== 'onoff'))
+									if (editEnabled || settings.hideDeviceHeader || (capability.id !== 'onoff'))
 									{
 										// create a switch for boolean capabilities
 										html += `<div class="capability-row">`;

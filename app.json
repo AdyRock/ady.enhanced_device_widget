@@ -1,7 +1,7 @@
 {
   "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
   "id": "ady.enhanced_device_widget",
-  "version": "1.1.30",
+  "version": "1.1.31",
   "compatibility": ">=12.1.0",
   "sdk": 3,
   "brandColor": "#FF7D4B",
@@ -668,6 +668,33 @@
             "pt": "Mostrar a caixa de seleção do modo de edição para poder mostrar / ocultar capacidades",
             "pl": "Pokaż pole wyboru trybu edycji, aby móc pokazywać / ukrywać zdolności",
             "ko": "기능을 표시 / 숨기려면 편집 모드 확인란을 표시하십시오"
+          }
+        },
+        {
+          "id": "hideDeviceHeader",
+          "type": "checkbox",
+          "value": false,
+          "title": {
+            "en": "Hide device header",
+            "nl": "Apparaatkop verbergen",
+            "de": "Gerätekopf ausblenden",
+            "fr": "Masquer l'en-tête de l'appareil",
+            "es": "Ocultar encabezado del dispositivo",
+            "it": "Nascondi intestazione del dispositivo",
+            "pt": "Ocultar cabeçalho do dispositivo",
+            "pl": "Ukryj nagłówek urządzenia",
+            "ko": "장치 헤더 숨기기"
+          },
+          "hint": {
+            "en": "Hide the device name and icon. The edit control remains visible when Edit Mode is enabled.",
+            "nl": "Verberg de apparaatnaam en het pictogram. De bewerkingsknop blijft zichtbaar als de bewerkingsmodus is ingeschakeld.",
+            "de": "Gerätenamen und Symbol ausblenden. Die Bearbeitungssteuerung bleibt sichtbar, wenn der Bearbeitungsmodus aktiviert ist.",
+            "fr": "Masquer le nom et l'icône de l'appareil. La commande de modification reste visible si le mode édition est activé.",
+            "es": "Oculta el nombre y el icono del dispositivo. El control de edición sigue visible si el modo de edición está activado.",
+            "it": "Nasconde il nome e l'icona del dispositivo. Il controllo di modifica resta visibile quando la modalità di modifica è attiva.",
+            "pt": "Oculta o nome e o ícone do dispositivo. O controle de edição permanece visível quando o modo de edição está ativado.",
+            "pl": "Ukrywa nazwę i ikonę urządzenia. Kontrolka edycji pozostaje widoczna, gdy tryb edycji jest włączony.",
+            "ko": "장치 이름과 아이콘을 숨깁니다. 편집 모드가 활성화되어 있으면 편집 컨트롤은 계속 표시됩니다."
           }
         },
         {

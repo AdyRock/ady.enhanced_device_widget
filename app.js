@@ -10,10 +10,10 @@ if (process.env.DEBUG === '1')
 
 const Homey = require('homey');
 const { HomeyAPI } = require('homey-api');
-const { Parser } = require('expr-eval');
 const DeviceManager = require('./lib/DeviceManager');
 const DeviceDispatcher = require('./lib/DeviceStateChangedDispatcher');
 const nodemailer = require('./nodemailer');
+const evaluateMathExpression = require('./lib/evaluateMathExpression');
 // const math = require('mathjs');
 
 class MyApp extends Homey.App
@@ -140,7 +140,7 @@ class MyApp extends Homey.App
 			}
 
 			// Evaluate the colour to see if it's a math expression
-			colour = Parser.evaluate(colour);
+			colour = evaluateMathExpression(colour);
 
 			// eslint-disable-next-line no-restricted-globals
 			if (!isNaN(colour))
